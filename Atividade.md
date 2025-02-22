@@ -247,7 +247,7 @@ git status
 ```
 
 ```bash
-gi
+git commit -m "feat: adiciona rota /welcome"
 ```
 
 ## De volta à branch `main`
